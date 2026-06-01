@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - collectable
+  - enemies
+  - Logic
+  - WINNABLE
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - ground
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: background
+    uniqueID: 1231824459
+    locked: 0
+  - name: props
+    uniqueID: 2075761781
+    locked: 0
+  - name: entity
+    uniqueID: 2321870457
+    locked: 0
+  - name: foreground
+    uniqueID: 3560132885
+    locked: 0
+  m_RenderingLayers:
+  - Default

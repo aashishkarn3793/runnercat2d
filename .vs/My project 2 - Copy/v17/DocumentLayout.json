@@ -1,0 +1,204 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Aashish karn\\My project 2 - Copy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F618F960-B777-2EF9-547E-8A8696D1126A}|Assembly-CSharp.csproj|c:\\users\\aashish karn\\my project 2 - copy\\assets\\script\\logic_manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F618F960-B777-2EF9-547E-8A8696D1126A}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\logic_manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F618F960-B777-2EF9-547E-8A8696D1126A}|Assembly-CSharp.csproj|C:\\Users\\Aashish karn\\My project 2 - Copy\\assets\\script\\opposum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F618F960-B777-2EF9-547E-8A8696D1126A}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\opposum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F618F960-B777-2EF9-547E-8A8696D1126A}|Assembly-CSharp.csproj|C:\\Users\\Aashish karn\\My project 2 - Copy\\assets\\script\\frogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F618F960-B777-2EF9-547E-8A8696D1126A}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\frogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F618F960-B777-2EF9-547E-8A8696D1126A}|Assembly-CSharp.csproj|C:\\Users\\Aashish karn\\My project 2 - Copy\\assets\\script\\character_movement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F618F960-B777-2EF9-547E-8A8696D1126A}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\character_movement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F618F960-B777-2EF9-547E-8A8696D1126A}|Assembly-CSharp.csproj|C:\\Users\\Aashish karn\\My project 2 - Copy\\assets\\script\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F618F960-B777-2EF9-547E-8A8696D1126A}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F618F960-B777-2EF9-547E-8A8696D1126A}|Assembly-CSharp.csproj|C:\\Users\\Aashish karn\\My project 2 - Copy\\assets\\script\\fallbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F618F960-B777-2EF9-547E-8A8696D1126A}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\fallbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F618F960-B777-2EF9-547E-8A8696D1126A}|Assembly-CSharp.csproj|C:\\Users\\Aashish karn\\My project 2 - Copy\\assets\\script\\gamewin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F618F960-B777-2EF9-547E-8A8696D1126A}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\gamewin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F618F960-B777-2EF9-547E-8A8696D1126A}|Assembly-CSharp.csproj|C:\\Users\\Aashish karn\\My project 2 - Copy\\assets\\script\\eagle_move.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F618F960-B777-2EF9-547E-8A8696D1126A}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\eagle_move.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F618F960-B777-2EF9-547E-8A8696D1126A}|Assembly-CSharp.csproj|C:\\Users\\Aashish karn\\My project 2 - Copy\\assets\\script\\logic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F618F960-B777-2EF9-547E-8A8696D1126A}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\logic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F618F960-B777-2EF9-547E-8A8696D1126A}|Assembly-CSharp.csproj|C:\\Users\\Aashish karn\\My project 2 - Copy\\assets\\script\\eagle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F618F960-B777-2EF9-547E-8A8696D1126A}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\eagle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F618F960-B777-2EF9-547E-8A8696D1126A}|Assembly-CSharp.csproj|C:\\Users\\Aashish karn\\My project 2 - Copy\\assets\\script\\camera_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F618F960-B777-2EF9-547E-8A8696D1126A}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\camera_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "logic.cs",
+              "DocumentMoniker": "C:\\Users\\Aashish karn\\My project 2 - Copy\\Assets\\script\\logic.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\logic.cs",
+              "ToolTip": "C:\\Users\\Aashish karn\\My project 2 - Copy\\Assets\\script\\logic.cs",
+              "RelativeToolTip": "Assets\\script\\logic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T03:55:37.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ENEMY.cs",
+              "DocumentMoniker": "C:\\Users\\Aashish karn\\My project 2 - Copy\\Assets\\script\\ENEMY.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\ENEMY.cs",
+              "ToolTip": "C:\\Users\\Aashish karn\\My project 2 - Copy\\Assets\\script\\ENEMY.cs",
+              "RelativeToolTip": "Assets\\script\\ENEMY.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T21:36:15.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "fallbox.cs",
+              "DocumentMoniker": "C:\\Users\\Aashish karn\\My project 2 - Copy\\Assets\\script\\fallbox.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\fallbox.cs",
+              "ToolTip": "C:\\Users\\Aashish karn\\My project 2 - Copy\\Assets\\script\\fallbox.cs",
+              "RelativeToolTip": "Assets\\script\\fallbox.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T10:50:07.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "gamewin.cs",
+              "DocumentMoniker": "C:\\Users\\Aashish karn\\My project 2 - Copy\\Assets\\script\\gamewin.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\gamewin.cs",
+              "ToolTip": "C:\\Users\\Aashish karn\\My project 2 - Copy\\Assets\\script\\gamewin.cs",
+              "RelativeToolTip": "Assets\\script\\gamewin.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T13:44:01.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LOGIC_MANAGER.cs",
+              "DocumentMoniker": "C:\\Users\\Aashish karn\\My project 2 - Copy\\Assets\\script\\LOGIC_MANAGER.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\LOGIC_MANAGER.cs",
+              "ToolTip": "C:\\Users\\Aashish karn\\My project 2 - Copy\\Assets\\script\\LOGIC_MANAGER.cs",
+              "RelativeToolTip": "Assets\\script\\LOGIC_MANAGER.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAQwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T13:16:15.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "eagle_move.cs",
+              "DocumentMoniker": "C:\\Users\\Aashish karn\\My project 2 - Copy\\Assets\\script\\eagle_move.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\eagle_move.cs",
+              "ToolTip": "C:\\Users\\Aashish karn\\My project 2 - Copy\\Assets\\script\\eagle_move.cs",
+              "RelativeToolTip": "Assets\\script\\eagle_move.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T11:15:36.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "eagle.cs",
+              "DocumentMoniker": "C:\\Users\\Aashish karn\\My project 2 - Copy\\Assets\\script\\eagle.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\eagle.cs",
+              "ToolTip": "C:\\Users\\Aashish karn\\My project 2 - Copy\\Assets\\script\\eagle.cs",
+              "RelativeToolTip": "Assets\\script\\eagle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T10:56:51.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "opposum.cs",
+              "DocumentMoniker": "C:\\Users\\Aashish karn\\My project 2 - Copy\\Assets\\script\\opposum.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\opposum.cs",
+              "ToolTip": "C:\\Users\\Aashish karn\\My project 2 - Copy\\Assets\\script\\opposum.cs",
+              "RelativeToolTip": "Assets\\script\\opposum.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T22:03:47.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frogcontroller.cs",
+              "DocumentMoniker": "C:\\Users\\Aashish karn\\My project 2 - Copy\\Assets\\script\\frogcontroller.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\frogcontroller.cs",
+              "ToolTip": "C:\\Users\\Aashish karn\\My project 2 - Copy\\Assets\\script\\frogcontroller.cs",
+              "RelativeToolTip": "Assets\\script\\frogcontroller.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAgwE8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T21:41:35.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "character_movement.cs",
+              "DocumentMoniker": "C:\\Users\\Aashish karn\\My project 2 - Copy\\Assets\\script\\character_movement.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\character_movement.cs",
+              "ToolTip": "C:\\Users\\Aashish karn\\My project 2 - Copy\\Assets\\script\\character_movement.cs",
+              "RelativeToolTip": "Assets\\script\\character_movement.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAgwEwAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T16:38:21.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "camera_controller.cs",
+              "DocumentMoniker": "C:\\Users\\Aashish karn\\My project 2 - Copy\\Assets\\script\\camera_controller.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\camera_controller.cs",
+              "ToolTip": "C:\\Users\\Aashish karn\\My project 2 - Copy\\Assets\\script\\camera_controller.cs",
+              "RelativeToolTip": "Assets\\script\\camera_controller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T15:11:02.462Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
